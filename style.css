@@ -1,0 +1,211 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css");
+
+:root {
+    --bg-body: #f4f7f6;
+    --bg-surface: white;
+    --text-primary: #333;
+    --text-light: white;
+
+    --color-primary: #1abc9c;
+    --color-dark: #2c3e50;
+
+    --btn-bg: #e74c3c;
+    --btn-hover: #2980b9;
+
+    --bg-info: #ecf0f1;
+    --border-info: #3498db;
+    --bg-success: #e8f8f5;
+    --border-input: #ccc;
+    --border-light: #ddd;
+
+    --slot-text: #f1c40f;
+    --slot-border: #34495e;
+
+    --shadow-light: rgba(0, 0, 0, 0.05);
+    --shadow-medium: rgba(0, 0, 0, 0.1);
+    --shadow-dark: rgba(0, 0, 0, 0.2);
+    --shadow-inset: rgba(0, 0, 0, 0.5);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "monospace", "FontAwesome", sans-serif;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--text-primary);
+    padding-top: 80px;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-dark);
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    z-index: 1000;
+    box-shadow: 0 2px 10px var(--shadow-medium);
+}
+
+.logo-container {
+    position: relative;
+    margin-right: 40px;
+    cursor: pointer;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.author-info {
+    display: none;
+    position: absolute;
+    top: 40px;
+    left: 0;
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    padding: 15px;
+    border-radius: 8px;
+    width: 200px;
+    box-shadow: 0 4px 15px var(--shadow-dark);
+    text-align: center;
+}
+
+.logo-container:hover .author-info {
+    display: block;
+}
+
+.author-info img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--color-primary);
+}
+
+.task-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: var(--bg-surface);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px var(--shadow-light);
+}
+
+.task-container h1 {
+    color: var(--color-dark);
+    margin-bottom: 15px;
+}
+
+.condition,
+.instruction {
+    background: var(--bg-info);
+    padding: 15px;
+    border-left: 5px solid var(--border-info);
+    margin-bottom: 20px;
+    border-radius: 0 5px 5px 0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+input,
+select,
+button {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid var(--border-input);
+    margin-top: 5px;
+}
+
+button {
+    background-color: var(--btn-bg);
+    color: var(--text-light);
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: var(--btn-hover);
+}
+
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: var(--bg-success);
+    border: 1px solid var(--color-primary);
+    border-radius: 5px;
+    min-height: 50px;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.catalog-item {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px var(--shadow-light);
+}
+
+.casino-slots {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.slot {
+    font-size: 60px;
+    font-weight: bold;
+    background: var(--color-dark);
+    color: var(--slot-text);
+    padding: 20px 40px;
+    border-radius: 10px;
+    border: 5px solid var(--slot-border);
+    box-shadow: inset 0 0 15px var(--shadow-inset);
+    min-width: 120px;
+    text-align: center;
+}
+
+.dice-container {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    font-size: 24px;
+}

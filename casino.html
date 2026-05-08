@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Казік</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="logo-container">
+                <span class="logo">KUKARIKU</span>
+                <div class="author-info">
+                    <img src="fartix.jpg" alt="photo" />
+                    <h4>АбоБа БубаБУ</h4>
+                    <p>Web КуакукА</p>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="password.html">Генератор</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="casino.html">Казік</a></li>
+            </ul>
+        </nav>
+
+        <div class="task-container">
+            <h1>Казік</h1>
+            <div class="condition">
+                <strong>Умова:</strong> Створити 3 поля з цифрами від 0-9.
+                Згенерувати їх випадковим чином. При виграші (всі 3 цифри
+                однакові) має з'являтись спливаюче вікно.
+            </div>
+
+            <div class="instruction">
+                <strong>Інструкція:</strong> Натисніть велику червону кнопку
+                (можливо пару десятків раз)
+            </div>
+
+            <div class="casino-slots">
+                <div class="slot" id="slot1">7</div>
+                <div class="slot" id="slot2">7</div>
+                <div class="slot" id="slot3">7</div>
+            </div>
+
+            <div style="text-align: center">
+                <button
+                    id="spin-btn"
+                    style="font-size: 20px; padding: 15px 40px"
+                >
+                    Депнути!
+                </button>
+            </div>
+        </div>
+
+        <script src="casino.js"></script>
+    </body>
+</html>
